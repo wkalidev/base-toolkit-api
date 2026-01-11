@@ -1,0 +1,26 @@
+{
+  "name": "base-toolkit-api",
+  "version": "1.0.0",
+  "description": "Complete Base Network Toolkit API - Gas prices, wallet validation, token prices and more",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "base",
+    "blockchain",
+    "api",
+    "crypto",
+    "web3"
+  ],
+  "author": "zcodebase",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0",
+    "ethers": "^6.9.0",
+    "node-cache": "^5.1.2"
+  }
+}
